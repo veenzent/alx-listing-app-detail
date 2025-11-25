@@ -27,6 +27,7 @@ export interface Offers {
 export interface PropertyProps {
   name: string;
   address: Address;
+  description: string;
   rating: number;
   category: string[];
   price: number;

@@ -31,6 +31,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Bali",
       country: "Indonesia"
     },
+    description: "...",
     rating: 4.89,
     category: ["Luxury Villa", "Pool", "Free Parking"],
     price: 3200,
@@ -49,6 +50,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Colorado",
       country: "USA"
     },
+    description: "...",
     rating: 4.70,
     category: ["Mountain View", "Fireplace", "Self Checkin"],
     price: 1800,
@@ -67,6 +69,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "California",
       country: "USA"
     },
+    description: "...",
     rating: 4.92,
     category: ["Desert View", "Pet Friendly", "Self Checkin"],
     price: 1500,
@@ -85,6 +88,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "New York",
       country: "USA"
     },
+    description: "...",
     rating: 4.85,
     category: ["City View", "Free WiFi", "24h Checkin"],
     price: 4500,
@@ -103,6 +107,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Otago",
       country: "New Zealand"
     },
+    description: "...",
     rating: 4.77,
     category: ["Riverside", "Private Dock", "Free Kayaks"],
     price: 2800,
@@ -121,6 +126,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Bali",
       country: "Indonesia"
     },
+    description: "...",
     rating: 4.95,
     category: ["Beachfront", "Private Pool", "Chef Service"],
     price: 5000,
@@ -139,6 +145,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Alberta",
       country: "Canada"
     },
+    description: "...",
     rating: 4.65,
     category: ["Lakeside", "Mountain View", "Hiking Trails"],
     price: 2300,
@@ -157,6 +164,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Surat Thani",
       country: "Thailand"
     },
+    description: "...",
     rating: 4.80,
     category: ["Garden", "Free Parking", "Self Checkin"],
     price: 2750,
@@ -175,6 +183,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Berlin",
       country: "Germany"
     },
+    description: "...",
     rating: 4.60,
     category: ["City Center", "Free WiFi", "24h Checkin"],
     price: 2000,
@@ -193,6 +202,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "British Columbia",
       country: "Canada"
     },
+    description: "...",
     rating: 4.72,
     category: ["Secluded", "Hot Tub", "Self Checkin"],
     price: 2600,
@@ -211,6 +221,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Salerno",
       country: "Italy"
     },
+    description: "...",
     rating: 4.93,
     category: ["Cliffside", "Infinity Pool", "Sea View"],
     price: 6000,
@@ -229,6 +240,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Queensland",
       country: "Australia"
     },
+    description: "...",
     rating: 4.83,
     category: ["Beachfront", "Pet Friendly", "Free Parking"],
     price: 3400,
@@ -247,6 +259,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Tuscany",
       country: "Italy"
     },
+    description: "...",
     rating: 4.67,
     category: ["Historical", "Free Breakfast", "Self Checkin"],
     price: 2700,
@@ -265,6 +278,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Tokyo",
       country: "Japan"
     },
+    description: "...",
     rating: 4.81,
     category: ["City Center", "Free WiFi", "Public Transport"],
     price: 2200,
@@ -283,6 +297,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Mara",
       country: "Tanzania"
     },
+    description: "...",
     rating: 4.97,
     category: ["Safari", "Guided Tours", "Free Breakfast"],
     price: 4500,
@@ -301,6 +316,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Gloucestershire",
       country: "UK"
     },
+    description: "...",
     rating: 4.58,
     category: ["Countryside", "Fireplace", "Self Checkin"],
     price: 1800,
@@ -319,6 +335,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Île-de-France",
       country: "France"
     },
+    description: "...",
     rating: 4.86,
     category: ["Riverfront", "Private Garden", "Self Checkin"],
     price: 5000,
@@ -337,6 +354,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Valais",
       country: "Switzerland"
     },
+    description: "...",
     rating: 4.75,
     category: ["Mountain View", "Ski Access", "Fireplace"],
     price: 3900,
@@ -355,6 +373,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Victoria",
       country: "Seychelles"
     },
+    description: "...",
     rating: 4.98,
     category: ["Beachfront", "Private Pool", "Chef Service"],
     price: 6500,
@@ -373,6 +392,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       city: "Western Cape",
       country: "South Africa"
     },
+    description: "...",
     rating: 4.78,
     category: ["Ocean View", "Private Pool", "Self Checkin"],
     price: 4100,
